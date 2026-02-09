@@ -1,0 +1,11 @@
+date,product,category,quantity,price
+2025-01-01,Laptop,Electronics,5,55000
+2025-01-01,Headphones,Electronics,12,2500
+2025-01-02,Office Chair,Furniture,4,8000
+2025-01-03,Notebook,Stationery,30,120
+2025-01-03,Pen,Stationery,100,20
+2025-01-04,Smartphone,Electronics,6,32000
+2025-01-05,Desk Lamp,Furniture,8,1500
+2025-01-06,Backpack,Accessories,10,2200
+2025-01-07,Mouse,Electronics,15,700
+2025-01-08,Keyboard,Electronics,9,1800
